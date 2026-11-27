@@ -103,6 +103,10 @@ export const EVENT_TYPES = {
     name: "Atelier Cuisine" as EventType,
     href: "atelier-cuisine",
   },
+  CREP_ART: {
+    name: "Crêp'Art" as EventType,
+    href: ROUTES.CAFE_ASSOCIATIF,
+  },
   ATELIER_PHILO: {
     name: "Atelier philo" as EventType,
     href: ROUTES.PHILOSOPHIE.SUBPAGES.ATELIERS,

@@ -41,6 +41,7 @@ export type EventType =
   | "Ecriture spontanée"
   | "Maraude"
   | "Atelier Cuisine"
+  | "Crêp'Art"
   | "Atelier Vocal"
   | "Exploration Vocale"
   | "Psychophonie"

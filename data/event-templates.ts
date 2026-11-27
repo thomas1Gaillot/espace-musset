@@ -178,6 +178,7 @@ export const RECURRING_EVENT_TEMPLATES = {
     category: EVENT_CATEGORIES.VOLONTARIAT,
     type: EVENT_TYPES.MARAUDE,
     eventLink: ROUTES.CONTACT,
+    eventContact: "Letizia +39 366 256 8399 ou page contact du site",
   } as EventTemplate,
 
   // Café Associatif Events
@@ -233,6 +234,7 @@ export const RECURRING_EVENT_TEMPLATES = {
     category: EVENT_CATEGORIES.VOLONTARIAT,
     type: EVENT_TYPES.MARAUDE,
     eventLink: ROUTES.CONTACT,
+    eventContact: "Letizia +39 366 256 8399 ou page contact du site",
   } as EventTemplate,
 } as const;
 

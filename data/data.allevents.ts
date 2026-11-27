@@ -378,6 +378,64 @@ const oneTimeEvents: EventData[] = [
     eventLink:
       "https://www.eventbrite.fr/e/billets-les-sages-fous-de-lhimalaya-2002921597415",
   }),
+
+  // Décembre 2026
+  createEvent({
+    title: "Aquarelle et Crêpe",
+    dateObj: new Date("2026-12-03"),
+    time: "19:30",
+    image: "/event/crepart.jpg",
+    price: "Gratuit",
+    category: EVENT_CATEGORIES.CAFE_ASSOCIATIF,
+    type: EVENT_TYPES.CREP_ART,
+    eventLink: ROUTES.CONTACT,
+  }),
+
+  createEvent({
+    title: "Journée mondiale du volontariat - Nettoyons notre cité",
+    dateObj: new Date("2026-12-05"),
+    time: "15:00",
+    image: "/event/journeevolontariat.jpg",
+    price: "Gratuit",
+    category: EVENT_CATEGORIES.VOLONTARIAT,
+    type: EVENT_TYPES.ZERO_DECHET,
+    eventLink:
+      "https://www.eventbrite.fr/e/billets-journee-mondiale-du-volontariat-2005515374472",
+  }),
+
+  createEvent({
+    title: "Ciné surprise",
+    dateObj: new Date("2026-12-05"),
+    time: "19:30",
+    image: "/event/cineclub.png",
+    price: "5 €",
+    category: EVENT_CATEGORIES.CAFE_ASSOCIATIF,
+    type: EVENT_TYPES.SPECTACLE,
+    eventContact: "06 59 11 95 71",
+  }),
+
+  createEvent({
+    title: "Café Philo : L'intelligence artificielle nous permet-elle de penser ?",
+    dateObj: new Date("2026-12-08"),
+    time: "19:30",
+    image: "/event/cafephiloia.jpeg",
+    price: "6 €",
+    category: EVENT_CATEGORIES.PHILOSOPHIE,
+    type: EVENT_TYPES.CAFE_PHILO,
+    eventLink:
+      "https://www.eventbrite.fr/e/billets-cafe-philo-l-intelligence-artificielle-nous-permet-elle-de-penser-2002429029130?aff=erelpanelorg",
+  }),
+
+  createEvent({
+    title: "Concert au chapeau",
+    dateObj: new Date("2026-12-18"),
+    time: "20:30",
+    image: "/event/concert-noel.jpg",
+    price: "Au chapeau",
+    category: EVENT_CATEGORIES.CAFE_ASSOCIATIF,
+    type: EVENT_TYPES.SPECTACLE,
+    eventLink: ROUTES.CONTACT,
+  }),
 ];
 
 
@@ -472,12 +530,13 @@ const mercrediMontessori = generateEventsByDayOfWeek(
   3 // Wednesday
 );
 
+const LETIZIA_CONTACT = "Letizia +39 366 256 8399 ou page contact du site";
+
 // Atelier philosophie - Every Wednesday, November 2026 to June 2027, 19h30-22h00
-// Exclu : 4 et 11 nov 2026, ateliers de décembre 2026 sauf le 1er (2 déc)
+// Exclu : 4 et 11 nov 2026, ateliers de décembre 2026 sauf le 2 et le 9 déc
 const atelierPhiloExclusions = new Set([
   "2026-11-04",
   "2026-11-11",
-  "2026-12-09",
   "2026-12-16",
   "2026-12-23",
   "2026-12-30",
@@ -487,7 +546,18 @@ const atelierPhilosophieMercredi = generateEventsByDayOfWeek(
   new Date("2026-11-01"),
   new Date("2027-06-30"),
   3 // Wednesday
-).filter((event) => !atelierPhiloExclusions.has(event.dateObj.toISOString().slice(0, 10)));
+)
+  .filter((event) => !atelierPhiloExclusions.has(event.dateObj.toISOString().slice(0, 10)))
+  .map((event) =>
+    ["2026-12-02", "2026-12-09"].includes(event.dateObj.toISOString().slice(0, 10))
+      ? {
+          ...event,
+          eventContact: LETIZIA_CONTACT,
+          eventLink:
+            "https://www.eventbrite.fr/e/billets-dire-oui-a-la-vie-atelier-de-philosophie-pratique-2000901663739",
+        }
+      : event
+  );
 
 // Et si on chantait - Every Wednesday, septembre 2026 to décembre 2026
 const etSiOnChantaitSeptDec = [
@@ -813,7 +883,7 @@ const vacancesHiver2026 = generateEventsFromDates(
     eventLink: ROUTES.CONTACT,
   },
   [
-    new Date("2026-12-18"),
+    // 18 déc : concert au chapeau, le lieu est ouvert le soir
     new Date("2026-12-19"),
     new Date("2026-12-20"),
     new Date("2026-12-21"),

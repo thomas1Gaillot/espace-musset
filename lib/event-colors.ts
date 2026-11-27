@@ -83,6 +83,11 @@ export const getEventColor = (eventType: EventType): ColorScheme => {
       backgroundColor: "#ecfdf5",
       textColor: "#064e3b",
     },
+    "Crêp'Art": {
+      borderColor: "#d97706",
+      backgroundColor: "#fffbeb",
+      textColor: "#78350f",
+    },
     Méditation: {
       borderColor: "#10b981",
       backgroundColor: "#ecfdf5",

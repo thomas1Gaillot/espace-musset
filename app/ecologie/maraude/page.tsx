@@ -128,11 +128,11 @@ const Maraude = () => {
           </h2>
           <p className="text-lg text-muted-foreground mb-6">
             {
-              "Pour rejoindre le groupe, contactez Claire qui coordonne les maraudes et la préparation des repas."
+              "Pour rejoindre le groupe, contactez Letizia (+39 366 256 8399) qui coordonne les maraudes et la préparation des repas, ou passez par la page contact du site."
             }
           </p>
           <Button size="lg" variant="outline" asChild>
-            <Link href={ROUTES.CONTACT}>{"Contacter Claire"}</Link>
+            <Link href={ROUTES.CONTACT}>{"Contacter Letizia"}</Link>
           </Button>
         </div>
       </div>
