@@ -427,10 +427,21 @@ const oneTimeEvents: EventData[] = [
   }),
 
   createEvent({
+    title: "Spectacle de théâtre d'improvisation - Les diseuses de mauvaise amertumes",
+    dateObj: new Date("2026-12-12"),
+    time: "20:30 à 21:45",
+    image: "/event/art-atelier-impro.webp",
+    price: "Gratuit",
+    category: EVENT_CATEGORIES.CAFE_ASSOCIATIF,
+    type: EVENT_TYPES.SPECTACLE,
+    eventLink: ROUTES.CONTACT,
+  }),
+
+  createEvent({
     title: "Concert au chapeau",
     dateObj: new Date("2026-12-18"),
     time: "20:30",
-    image: "/event/concert-noel.jpg",
+    image: "/event/concert_improbable.jpeg",
     price: "Au chapeau",
     category: EVENT_CATEGORIES.CAFE_ASSOCIATIF,
     type: EVENT_TYPES.SPECTACLE,
