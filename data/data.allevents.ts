@@ -427,7 +427,7 @@ const oneTimeEvents: EventData[] = [
   }),
 
   createEvent({
-    title: "Spectacle de théâtre d'improvisation - Les diseuses de bonnes amertumes",
+    title: "Spectacle de théâtre d'improvisation - Les diseuses de bonne amertume",
     dateObj: new Date("2026-12-12"),
     time: "20:30 à 21:45",
     image: "/event/art-atelier-impro.webp",
