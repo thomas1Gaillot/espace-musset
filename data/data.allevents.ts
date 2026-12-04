@@ -427,10 +427,10 @@ const oneTimeEvents: EventData[] = [
   }),
 
   createEvent({
-    title: "Spectacle de théâtre d'improvisation - Les diseuses de bonne amertume",
+    title: "Théâtre d'improvisation : Les élèves des diseuses",
     dateObj: new Date("2026-12-12"),
     time: "20:30 à 21:45",
-    image: "/event/art-atelier-impro.webp",
+    image: "/event/spectacle_diseuse.jpeg",
     price: "Gratuit",
     category: EVENT_CATEGORIES.CAFE_ASSOCIATIF,
     type: EVENT_TYPES.SPECTACLE,
